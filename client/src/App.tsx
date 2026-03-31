@@ -1,6 +1,5 @@
 import { useState, useEffect, useCallback } from 'react'; // useCallback 추가!
 import { handleDelete } from './api/delete';
-import { success } from '../node_modules/zod/v4/mini/schemas';
 
 interface WorkLog {
   _id: string;
